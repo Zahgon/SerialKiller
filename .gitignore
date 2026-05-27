@@ -45,3 +45,8 @@ coverage/
 
 #artifacts
 logo.xcf
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
